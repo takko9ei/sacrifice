@@ -17,7 +17,7 @@ config/icon="res://icon.svg"
 
 [autoload]
 
-Sacrifice="*uid://10vfev3uue5r"
+Sacrifice="*res://scripts/sacrifice_manager.gd"
 
 [display]
 

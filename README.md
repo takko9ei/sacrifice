@@ -10,6 +10,7 @@ A "subtractive" Metroidvania built in Godot 4.x: instead of gaining new abilitie
 
 - [Concept](#concept)
 - [How to Play](#how-to-play)
+- [Local Web Playtest](#local-web-playtest)
 - [The Sacrifice System](#the-sacrifice-system)
 - [Level Structure](#level-structure)
 - [Technical Architecture](#technical-architecture)
@@ -47,6 +48,21 @@ Three design pillars govern every tradeoff (in priority order):
 Run the project in Godot (F5) to boot the title screen. Press `interact` to break through it into the game. Each level ends at an altar that demands the sacrifice of `"fourthwall"` — pressing it there carries you into the next level, until the third and final level's altar plays the real ending and returns you to the title screen. `R` resets and reloads whichever level you're currently on, including mid-ending.
 
 Approaching any altar shows an in-world hint of what it does; nothing actually happens until you press `interact` to confirm. Concepts start locked — you have to find and trigger the right altar before a key does anything.
+
+## Local Web Playtest
+
+If `exports/sacrifice-playtest.html` is already built, open it directly in a current Chromium browser with WebGL 2 enabled. Click the game canvas and press **E** to start.
+
+To rebuild it, install Godot 4.6 stable and its matching export templates, then run these commands from the repository root.
+
+```sh
+mkdir -p exports/web
+godot --headless --editor --import
+godot --headless --export-release "Web Playtest" exports/web/index.html
+python3 tools/make_web_playtest.py
+```
+
+Keep the generated files under `exports/` local until the project's asset permissions are confirmed.
 
 ---
 

@@ -6,7 +6,6 @@
 # 旧版/导出相关（保险起见一并忽略）
 .import/
 export.cfg
-export_presets.cfg
 
 # 导出的可执行文件与打包产物
 *.exe
